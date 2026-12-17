@@ -29,10 +29,8 @@ function getHumanChoice(){
         alert("Eingabe Ungültig!")
     }
 }
-let humanscore = 0
+let humanScore = 0
 let computerScore = 0
-let humanSelection = getHumanChoice()
-let computerSelection = getComputerChoice()
 
 function playRound(humanChoice, computerChoice){
     if (humanChoice === computerChoice) {
@@ -42,28 +40,31 @@ function playRound(humanChoice, computerChoice){
         computerScore++
     } else if (humanChoice === "scissor" && computerChoice === "paper") {
         console.log("Gewonnen, Schere besiegt Papier!")
-        humanscore++
+        humanScore++
     } else if (humanChoice === "rock" && computerChoice === "paper") {
         console.log("Verloren, Papier besiegt den Stein!")
         computerScore++
     } else if (computerChoice === "rock" && humanChoice === "paper"){
         console.log("Gewonnen, Papier gewinnt gegen den Stein!")
-        humanChoice++
+        humanScore++
     } else if (computerChoice === "rock" && humanChoice === "scissor"){
         console.log("Verloren, Stein besiegt Schere!")
         computerScore++
     } else if (humanChoice === "rock" && computerChoice === "scissor"){
         console.log("Gewonnen, Stein besiegt Schere!")
-        humanscore++
+        humanScore++
     }
 }
 
 function playGame(){
-    playRound(humanSelection, computerSelection)
-    playRound(humanSelection, computerSelection)
-    playRound(humanSelection, computerSelection)
-    playRound(humanSelection, computerSelection)
-    playRound(humanSelection, computerSelection)
-
+    for (let i = 0; i < 5; i++) {
+        playRound(getHumanChoice(), getComputerChoice())
+    }
+    if (computerScore > humanScore){
+        alert("Computer hat Gewonnen!")
+    } else if (humanScore > computerScore){
+        alert("Du hast gewonnen!")
+    } else if (humanScore === computerScore){
+        alert("Unentschieden!")
+    }
 }
-playGame()
