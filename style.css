@@ -26,8 +26,13 @@ body {
 
 button {
     transition-duration: 0.4s;
+    animation: schweben 3s ease-in-out infinite;
 }
+@keyframes schweben {
+    0%, 100%{transform: translateY(0);}
+    50% {transform: translateY(-6px);}
 
+}
 .titelContainer {
     display: flex;
     flex-direction: column;
