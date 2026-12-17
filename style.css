@@ -1,7 +1,12 @@
-button{
-
+button:hover {
+    cursor: pointer;
+    background-color: lightskyblue; /* Green */
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(80, 130, 255, 0.8);
 }
-.container{
+
+.container {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -9,11 +14,49 @@ button{
     width: 100%;
 }
 
+button:active {
+    transform: scale(0.95);
+}
 
-body{
+body {
     height: 100vh;
     width: 100vw;
+    background-color: lightsteelblue;
 }
-button{
 
+button {
+    transition-duration: 0.4s;
+}
+
+.titelContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.text {
+    font-family: "Roboto Thin", sans-serif;
+}
+
+.titel {
+    font-size: 50px;
+    color: rebeccapurple;
+    margin-bottom: 10px;
+}
+
+.beschreibung {
+    color: rebeccapurple;
+    margin-bottom: 30px;
+}
+
+.spielbutton {
+    background-color: deepskyblue;
+    color: white;
+    border-radius: 5px;
+    border: lightskyblue 3px solid;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
