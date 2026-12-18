@@ -30,8 +30,10 @@ function getHumanChoice(){
     } else if (answer === 3) {
         rockPaperScissor = "scissor"
         return rockPaperScissor
-    } else {
+    } else if (answer !== null){
         alert("Eingabe Ungültig!")
+
+    } else {
         return null
     }
 }
