@@ -60,8 +60,5 @@ button {
     color: white;
     border-radius: 5px;
     border: lightskyblue 3px solid;
-    padding-left: 30px;
-    padding-right: 30px;
-    padding-top: 10px;
-    padding-bottom: 10px;
+    padding: 10px 30px;
 }

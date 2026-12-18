@@ -14,7 +14,12 @@ function getComputerChoice(){
 }
 
 function getHumanChoice(){
-    let answer = parseInt(prompt("Please enter Rock[1]/Paper[2]/Scissor[3]"));
+    let input = prompt("Please enter Rock[1]/Paper[2]/Scissor[3]");
+
+    if (input === null) {
+        return null;
+    }
+    let answer = parseInt(input)
     let rockPaperScissor = ""
     if (answer === 1) {
         rockPaperScissor = "rock"
@@ -27,8 +32,10 @@ function getHumanChoice(){
         return rockPaperScissor
     } else {
         alert("Eingabe Ungültig!")
+        return null
     }
 }
+
 let humanScore = 0
 let computerScore = 0
 
@@ -58,13 +65,18 @@ function playRound(humanChoice, computerChoice){
 
 function playGame(){
     for (let i = 0; i < 5; i++) {
-        playRound(getHumanChoice(), getComputerChoice())
+        let humanChoice = getHumanChoice();
+        if (humanChoice === null) {
+            alert("Spiel abgebrochen!");
+            return;
+        }
+        playRound(humanChoice, getComputerChoice());
     }
     if (computerScore > humanScore){
-        alert("Computer hat Gewonnen!")
+        alert("Computer hat Gewonnen!");
     } else if (humanScore > computerScore){
-        alert("Du hast gewonnen!")
+        alert("Du hast gewonnen!");
     } else if (humanScore === computerScore){
-        alert("Unentschieden!")
+        alert("Unentschieden!");
     }
 }
