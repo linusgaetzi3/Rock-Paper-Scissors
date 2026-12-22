@@ -1,12 +1,3 @@
-button:hover {
-    cursor: pointer;
-    background-color: lightskyblue; /* Green */
-    color: white;
-    transform: scale(2);
-    box-shadow: 0 0 25px rgba(80, 130, 255, 0.8);
-    border: deepskyblue 3px solid;
-}
-
 .container {
     display: flex;
     justify-content: center;
@@ -15,24 +6,12 @@ button:hover {
     width: 100%;
 }
 
-button:active {
-    transform: scale(0.95);
-}
-
 body {
     height: 100vh;
     width: 100vw;
     background-color: lightsteelblue;
 }
 
-button {
-    transition-duration: 0.4s;
-    animation: schweben 3s ease-in-out infinite;
-}
-@keyframes schweben {
-    0%, 100%{transform: translateY(0);}
-    50% {transform: translateY(-6px);}
-}
 .titelContainer {
     display: flex;
     flex-direction: column;
@@ -61,4 +40,41 @@ button {
     border-radius: 5px;
     border: lightskyblue 3px solid;
     padding: 10px 30px;
+    margin: 5px;
+    transition-duration: 0.4s;
+    animation: schweben 3s ease-in-out infinite;
+}
+
+.spielbutton:hover {
+    cursor: pointer;
+    background-color: lightskyblue;
+    color: white;
+    transform: scale(1.2);
+    box-shadow: 0 0 25px rgba(80, 130, 255, 0.8);
+    border: deepskyblue 3px solid;
+}
+
+.spielbutton:active {
+    transform: scale(0.95);
+}
+
+@keyframes schweben {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
+
+.buttons {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.ergebnis {
+    font-size: 24px;
+    color: rebeccapurple;
+    margin-bottom: 10px;
+}
+
+.score {
+    font-size: 18px;
+    color: rebeccapurple;
 }

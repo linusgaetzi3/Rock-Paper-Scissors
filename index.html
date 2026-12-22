@@ -1,18 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>Rock Paper Scissor</title>
     <link href="style.css" rel="stylesheet">
-    <script src="javascript.js"></script>
 </head>
 <body>
 <div class="container">
     <div class="titelContainer">
         <div class="text titel">Rock Paper Scissor</div>
-        <div class="text beschreibung">Öffne die Konsole um die Resultate zu sehen!</div>
-        <button class="text spielbutton" onclick="playGame()">Play Game</button>
+        <div class="text beschreibung">Wähle deine Wahl!</div>
+        <div class="buttons">
+            <button class="text spielbutton" id="rock">Stein</button>
+            <button class="text spielbutton" id="paper">Papier</button>
+            <button class="text spielbutton" id="scissor">Schere</button>
+        </div>
+        <div class="text ergebnis" id="ergebnis"></div>
+        <div class="text score" id="score">Du: 0 | Computer: 0</div>
     </div>
 </div>
+<script src="javascript.js"></script>
 </body>
 </html>
